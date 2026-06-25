@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leo Leo - Portal Docentes</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Nunito", sans-serif;
+        background-color: #fdfaf6;
+        color: #4a3629;
+        padding-bottom: 100px;
+      }
+      .top-nav {
+        background-color: #ffffff;
+        height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 30px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+      .logo-img {
+        height: 45px;
+        width: 45px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .main-container {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+      .subject-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+      }
+      .card {
+        border-radius: 24px;
+        padding: 25px;
+        height: 190px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        text-decoration: none;
+        transition: all 0.25s ease;
+        cursor: pointer;
+        position: relative;
+        top: 0;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+      }
+      .card:hover .view-badge {
+        background-color: rgba(255, 255, 255, 0.5);
+        transform: scale(1.05);
+      }
+      .card:active {
+        transform: translateY(2px);
+      }
+
+      .card-lenguaje {
+        background-color: #a0c9cd;
+        box-shadow: 0 8px 0 #85aeb2;
+        color: #ffffff;
+      }
+      .card-lenguaje:hover {
+        box-shadow:
+          0 13px 0 #85aeb2,
+          0 10px 20px rgba(133, 174, 178, 0.4);
+      }
+      .card-matematicas {
+        background-color: #f5e4a2;
+        box-shadow: 0 8px 0 #d9c888;
+        color: #8c5b19;
+      }
+      .card-matematicas:hover {
+        box-shadow:
+          0 13px 0 #d9c888,
+          0 10px 20px rgba(217, 200, 136, 0.4);
+      }
+      .card-historia {
+        background-color: #a4cca5;
+        box-shadow: 0 8px 0 #8ab38b;
+        color: #265926;
+      }
+      .card-historia:hover {
+        box-shadow:
+          0 13px 0 #8ab38b,
+          0 10px 20px rgba(138, 179, 139, 0.4);
+      }
+      .card-ciencias {
+        background-color: #cca4d9;
+        box-shadow: 0 8px 0 #b08bbd;
+        color: #5c206e;
+      }
+      .card-ciencias:hover {
+        box-shadow:
+          0 13px 0 #b08bbd,
+          0 10px 20px rgba(176, 139, 189, 0.4);
+      }
+
+      .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+      .card-img {
+        height: 80px;
+        width: 80px;
+        object-fit: contain;
+        filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.1));
+      }
+      .view-badge {
+        background-color: rgba(255, 255, 255, 0.3);
+        padding: 6px 14px;
+        border-radius: 12px;
+        font-size: 13px;
+        font-weight: 800;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        transition: all 0.2s ease;
+      }
+      .card-bottom h2 {
+        margin: 0 0 10px 0;
+        font-size: 26px;
+        font-weight: 900;
+      }
+      .action-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .progress-bar {
+        height: 8px;
+        background-color: rgba(0, 0, 0, 0.08);
+        border-radius: 4px;
+        width: 80%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top-nav">
+      <div
+        style="
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-weight: 900;
+          font-size: 22px;
+        "
+      >
+        <img src="logo.png" alt="Logo" class="logo-img" /> Leo Leo
+      </div>
+    </div>
+
+    <div class="main-container">
+      <div class="subject-grid">
+        <a
+          href="Leoleo lenguaje.pdf"
+          target="_blank"
+          class="card card-lenguaje"
+        >
+          <div class="card-header">
+            <img src="lenguaje.png" class="card-img" />
+            <div class="view-badge">Ver Cuaderno</div>
+          </div>
+          <div class="card-bottom">
+            <h2>Lenguaje</h2>
+            <div class="action-row"><div class="progress-bar"></div></div>
+          </div>
+        </a>
+        <a
+          href="material_matematicas.pdf"
+          target="_blank"
+          class="card card-matematicas"
+        >
+          <div class="card-header">
+            <img src="matematicas.png" class="card-img" />
+            <div class="view-badge">Ver Cuaderno</div>
+          </div>
+          <div class="card-bottom">
+            <h2>Matemáticas</h2>
+            <div class="action-row"><div class="progress-bar"></div></div>
+          </div>
+        </a>
+        <a
+          href="material_historia.pdf"
+          target="_blank"
+          class="card card-historia"
+        >
+          <div class="card-header">
+            <img src="historia.png" class="card-img" />
+            <div class="view-badge">Ver Cuaderno</div>
+          </div>
+          <div class="card-bottom">
+            <h2>Historia</h2>
+            <div class="action-row"><div class="progress-bar"></div></div>
+          </div>
+        </a>
+        <a
+          href="material_ciencias.pdf"
+          target="_blank"
+          class="card card-ciencias"
+        >
+          <div class="card-header">
+            <img src="ciencias.png" class="card-img" />
+            <div class="view-badge">Ver Cuaderno</div>
+          </div>
+          <div class="card-bottom">
+            <h2>Ciencias</h2>
+            <div class="action-row"><div class="progress-bar"></div></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
